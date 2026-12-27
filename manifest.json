@@ -1,0 +1,12 @@
+{
+  "name": "SPEAR Fake Deafen",
+  "description": "Others see you deafened in voice while you still hear them. Toggle in settings or with /fakedeafen.",
+  "authors": [
+    {
+      "name": "SPEAR",
+      "id": "0"
+    }
+  ],
+  "main": "index.js",
+  "hash": "c77f5b32e6d2f253d1b63b91ff099cd06064f556828da4c5304e41b9765e2747"
+}
